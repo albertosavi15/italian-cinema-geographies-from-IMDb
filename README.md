@@ -44,8 +44,9 @@ Il codice comprende le seguenti operazioni:
 2. **Distribuzione geografica:** conteggi per continente, paese e regione italiana, anche su base quinquennale.
 3. **Incidenza regionale e variazione temporale:** frequenze relative regionali e coefficienti di variazione, con aggregazioni annuali e quinquennali.
 4. **Mobilità regionale:** numero di regioni associate a ciascun film, coefficiente di mobilità, distribuzione per classi e andamento temporale; sono comprese elaborazioni che escludono il Lazio o i film associati esclusivamente al Lazio.
-5. **Autonomia regionale:** quota di film monoregionali sul totale dei film associati a ciascuna regione, anche per il periodo 2000–2025 e per quinquennio.
-6. **Tipologia territoriale:** classificazione delle regioni in quattro quadranti sulla base dell'incidenza nazionale e dell'indice di autonomia regionale, sia per il periodo 2000–2025 sia per il dataset completo.
+5. **Co-occorrenze regionali:** coppie di regioni presenti negli stessi film pluriregionali, confronto con un valore atteso tramite modello di permutazione (algoritmo *curveball*), prossimità, legami del Lazio, connettività della rete senza le regioni principali e quota di film pluriregionali che includono il Lazio per quinquennio; sia per il dataset completo sia per il periodo 2000–2025.
+6. **Autonomia regionale:** quota di film monoregionali sul totale dei film associati a ciascuna regione, anche per il periodo 2000–2025 e per quinquennio.
+7. **Tipologia territoriale:** classificazione delle regioni in quattro quadranti sulla base dell'incidenza nazionale e dell'indice di autonomia regionale, sia per il periodo 2000–2025 sia per il dataset completo.
 
 La versione pubblicata comprende **le operazioni selezionate per la tesi e alcune elaborazioni ulteriori**, ma non l'intero percorso esplorativo sviluppato durante la ricerca.
 
@@ -64,6 +65,8 @@ Mobility_Coefficient = (Region_Variety - 1) / (max_region_variety - 1)
 Un film associato a una sola regione ottiene 0; il valore 1 corrisponde alla massima varietà osservata nel campione di riferimento. Lo script ricalcola il massimo in alcune analisi su sottoinsiemi: valori normalizzati ottenuti con massimi differenti non sono direttamente confrontabili senza considerare tale differenza.
 
 **Indice di autonomia regionale.** È il rapporto tra il numero di film associati esclusivamente a una regione e il numero complessivo di film associati a quella regione, anche in compresenza con altre regioni. L'indice misura l'esclusività dell'associazione territoriale **all'interno dei dati disponibili**; non esprime indipendenza economica o produttiva.
+
+**Co-occorrenze regionali.** Per ogni film associato ad almeno due regioni si registrano tutte le coppie di regioni presenti e si conta, per ogni coppia, il numero di film in comune. Il conteggio è confrontato con un valore atteso: la media dei film in comune su 300 versioni rimescolate della tabella film–regioni, che conservano il numero di regioni di ogni film e il numero di film di ogni regione (Strona et al. 2014, *Nature Communications* 5, 4114). Una coppia è `sopra_atteso` quando il valore osservato supera quello del 95% delle permutazioni. I confini regionali usati nelle mappe sono scaricati da [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy) (è quindi necessaria una connessione a internet).
 
 **Quadranti regionali.** Le mediane dell'incidenza nazionale e dell'indice di autonomia dividono il piano in quattro categorie interpretative: `centrale`, `periferica autonoma`, `di snodo` e `subordinata`. Le categorie dipendono dagli indicatori e dal periodo scelto; non costituiscono giudizi generali sulle regioni.
 
@@ -155,8 +158,9 @@ The code includes the following operations:
 2. **Geographical distribution:** counts by continent, country, and Italian region, including five-year aggregations.
 3. **Regional incidence and temporal variation:** regional relative frequencies and coefficients of variation, aggregated annually and over five-year periods.
 4. **Regional mobility:** number of regions associated with each film, mobility coefficient, class distributions, and temporal trends; additional analyses exclude Lazio or films associated exclusively with Lazio.
-5. **Regional autonomy:** the proportion of single-region films among all films associated with a given region, including analyses for 2000–2025 and five-year periods.
-6. **Territorial typology:** classification of regions into four quadrants based on their national incidence and regional autonomy index, both for 2000–2025 and for the full dataset.
+5. **Regional co-occurrences:** pairs of regions appearing in the same multi-regional films, compared with an expected value from a permutation model (*curveball* algorithm), proximity, Lazio's links, network connectivity without the main regions, and the share of multi-regional films including Lazio by five-year period; for both the full dataset and 2000–2025.
+6. **Regional autonomy:** the proportion of single-region films among all films associated with a given region, including analyses for 2000–2025 and five-year periods.
+7. **Territorial typology:** classification of regions into four quadrants based on their national incidence and regional autonomy index, both for 2000–2025 and for the full dataset.
 
 The published version contains **the operations selected for the thesis as well as some additional analyses**, but not the entire exploratory workflow developed during the research.
 
@@ -175,6 +179,8 @@ Mobility_Coefficient = (Region_Variety - 1) / (max_region_variety - 1)
 A film associated with a single region receives 0; a value of 1 corresponds to the maximum regional variety observed in the reference sample. The script recalculates this maximum for certain subsets; normalized values obtained using different maxima are not directly comparable without accounting for this difference.
 
 **Regional autonomy index.** This is the ratio between films associated exclusively with a given region and all films associated with that region, including those also associated with other regions. It measures the exclusivity of territorial associations **within the available data**; it does not measure economic or production independence.
+
+**Regional co-occurrences.** For each film associated with at least two regions, all pairs of regions are recorded and, for each pair, the number of shared films is counted. The count is compared with an expected value: the mean number of shared films across 300 shuffled versions of the film–region table that keep the number of regions per film and the number of films per region (Strona et al. 2014, *Nature Communications* 5, 4114). A pair is `sopra_atteso` (above expected) when the observed value exceeds that of 95% of the permutations. Regional boundaries for the maps are downloaded from [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy) (an internet connection is required).
 
 **Regional quadrants.** The medians of national incidence and the regional autonomy index divide the regions into four interpretative categories: `centrale` (central), `periferica autonoma` (autonomous peripheral), `di snodo` (connecting), and `subordinata` (subordinate). These categories depend on the indicators and period selected and are not general evaluations of individual regions.
 
