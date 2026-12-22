@@ -28,9 +28,9 @@ Il repository pubblico contiene il codice delle analisi e la relativa documentaz
 | --- | --- | --- |
 | `clean_version_italian_cinema_geo_imdb.py` | Esportazione Python del notebook Google Colab contenente le analisi. | Pubblico nel repository |
 | `1_reference_backup_film_IMDb.csv` | Una riga per film: identificativo IMDb, titoli, anno e altri metadati cinematografici. | Su richiesta |
-| `geografie_cinema_ita_imdb.csv` | Dataset geografico in formato lungo: un film può comparire in più righe in relazione alle location registrate. Contiene, dove disponibili, luogo, coordinate e classificazioni territoriali. | Su richiesta |
+| `geografie_cinema_ita_imdb_integrato.csv` | Dataset geografico in formato lungo: un film può comparire in più righe in relazione alle location registrate. Contiene, dove disponibili, luogo, coordinate e classificazioni territoriali. | Su richiesta |
 
-Il primo CSV contiene **11.418 righe**; il secondo **18.495 righe**, riferite agli stessi **11.418 identificativi IMDb**. La differenza deriva dalla struttura uno-a-molti delle associazioni film–location e dalla presenza di film senza informazioni geografiche utilizzabili.
+Il primo CSV contiene **11.418 righe**; il secondo **20.850 righe**, riferite agli stessi **11.418 identificativi IMDb**. La differenza deriva dalla struttura uno-a-molti delle associazioni film–location e dalla presenza di film senza informazioni geografiche utilizzabili. Il dataset geografico è la versione integrata di dicembre 2026: alle 18.495 righe della raccolta originale (`fonte_location = scraping_originale`) si aggiungono 2.355 righe di location recuperate in una verifica successiva (`fonte_location = integrazione_dic2026`); la colonna `corretta_dic2026` segnala le 173 righe originali corrette nella stessa verifica.
 
 **Richiesta dei dati.** Chi desidera accedere ai dataset per finalità di studio, verifica o riproducibilità della ricerca può scrivere ad **Alberto Savi**: [albertosavi95@gmail.com](mailto:albertosavi95@gmail.com). La condivisione avverrà nel rispetto delle condizioni applicabili alle fonti originali.
 
@@ -142,9 +142,9 @@ The public repository contains the analysis code and its documentation. The scri
 | --- | --- | --- |
 | `clean_version_italian_cinema_geo_imdb.py` | Python export of the Google Colab notebook containing the analyses. | Publicly available in the repository |
 | `1_reference_backup_film_IMDb.csv` | One row per film, including IMDb identifier, titles, year, and other film metadata. | Available on request |
-| `geografie_cinema_ita_imdb.csv` | Long-format geographical dataset: a film may appear in multiple rows corresponding to its recorded locations. Includes place, coordinates, and territorial classifications where available. | Available on request |
+| `geografie_cinema_ita_imdb_integrato.csv` | Long-format geographical dataset: a film may appear in multiple rows corresponding to its recorded locations. Includes place, coordinates, and territorial classifications where available. | Available on request |
 
-The first CSV contains **11,418 rows**; the second contains **18,495 rows** relating to the same **11,418 IMDb identifiers**. This difference reflects the one-to-many structure of film–location associations and the inclusion of films without usable geographical information.
+The first CSV contains **11,418 rows**; the second contains **20,850 rows** relating to the same **11,418 IMDb identifiers**. This difference reflects the one-to-many structure of film–location associations and the inclusion of films without usable geographical information. The geographical dataset is the integrated version of December 2026: the 18,495 rows of the original collection (`fonte_location = scraping_originale`) are complemented by 2,355 location rows recovered in a later check (`fonte_location = integrazione_dic2026`); the `corretta_dic2026` column flags the 173 original rows corrected during the same check.
 
 **Requesting the data.** Researchers wishing to access the datasets for study, verification, or reproducibility purposes may contact **Alberto Savi** at [albertosavi95@gmail.com](mailto:albertosavi95@gmail.com). Data sharing is subject to the applicable terms of the original sources.
 
