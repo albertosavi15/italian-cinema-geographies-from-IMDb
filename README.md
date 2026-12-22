@@ -36,6 +36,8 @@ Il primo CSV contiene **11.418 righe**; il secondo **20.850 righe**, riferite ag
 
 Lo script produce tabelle CSV derivate, grafici e `film_locations_map.html`, una mappa interattiva delle location dotate di coordinate. Gli output vengono generati durante l'esecuzione e non sono necessari come input.
 
+**Tabelle aggregate.** La cartella `dati_aggregati/` contiene le tabelle CSV prodotte dal notebook sul dataset integrato (conteggi per continente, paese e regione, frequenze relative, coefficienti di variazione, mobilità media, autonomia, categorie, co-occorrenze regionali con valori attesi, quota del Lazio per quinquennio). Sono dati aggregati, senza righe per singolo film: permettono di verificare i valori e di ridisegnare le figure della tesi senza i dataset di partenza, che restano disponibili su richiesta nel rispetto delle condizioni d'uso di IMDb.
+
 ## 3. Analisi incluse
 
 Il codice comprende le seguenti operazioni:
@@ -149,6 +151,8 @@ The first CSV contains **11,418 rows**; the second contains **20,850 rows** rela
 **Requesting the data.** Researchers wishing to access the datasets for study, verification, or reproducibility purposes may contact **Alberto Savi** at [albertosavi95@gmail.com](mailto:albertosavi95@gmail.com). Data sharing is subject to the applicable terms of the original sources.
 
 The script generates derived CSV tables, charts, and `film_locations_map.html`, an interactive map of locations with available coordinates. These outputs are created during execution and are not required as inputs.
+
+**Aggregated tables.** The `dati_aggregati/` folder contains the CSV tables produced by the notebook on the integrated dataset (counts by continent, country and region, relative frequencies, coefficients of variation, mean mobility, autonomy, categories, regional co-occurrences with expected values, Lazio's share by five-year period). They are aggregated data, with no film-level rows: they allow the values to be checked and the thesis figures to be redrawn without the source datasets, which remain available on request in accordance with IMDb's conditions of use.
 
 ## 3. Included analyses
 
