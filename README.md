@@ -99,7 +99,7 @@ Il repository permette di esaminare il codice e, **una volta ottenuti i due CSV*
 
 I risultati dipendono dalla copertura e dalla qualità delle informazioni presenti in IMDb al momento della raccolta, dalle scelte di selezione del corpus e dalla disponibilità di corrispondenze geografiche. I film senza location utilizzabili restano nel dataset di riferimento, ma non contribuiscono ai conteggi che richiedono un territorio identificato. Le coordinate sono necessarie per la mappa interattiva, ma non per tutte le analisi territoriali.
 
-Come specificato nel testo della tesi, **le visualizzazioni presenti nell'elaborato sono state realizzate a partire dai dati prodotti dalle operazioni documentate in questo repository, anche mediante strumenti esterni**, tra cui **Datawrapper** e **Flourish**. Il repository documenta i calcoli e la produzione dei dati intermedi, ma non necessariamente la configurazione grafica esatta di ogni figura pubblicata.
+Come specificato nel testo della tesi, **le visualizzazioni presenti nell'elaborato sono state realizzate a partire dai dati prodotti dalle operazioni documentate in questo repository, anche mediante strumenti esterni**, tra cui **Datawrapper** e **Flourish**. Il repository documenta i calcoli e la produzione dei dati intermedi, ma non necessariamente la configurazione grafica esatta di ogni figura pubblicata. La sezione finale del notebook, *Figure della tesi (capitolo 5)*, ridisegna le figure del capitolo 5 con uno stile comune direttamente dai CSV prodotti dalle celle precedenti; i passaggi aggiunti solo per la resa grafica (curve smussate, scala comune tra mappe) sono indicati nelle celle.
 
 ## 8. Riferimento alla ricerca
 
@@ -213,7 +213,7 @@ The repository makes the code available for inspection and allows the quantitati
 
 The results depend on the coverage and quality of IMDb information at the time of collection, corpus selection decisions, and the availability of geographical matches. Films without usable locations remain in the reference dataset but do not contribute to counts requiring an identified territory. Coordinates are required for the interactive map but not for every territorial analysis.
 
-As explained in the thesis, **the visualizations included in the dissertation were created from data produced by the operations documented in this repository, also using external visualization tools**, including **Datawrapper** and **Flourish**. The repository documents the calculations and generation of intermediate data, but does not necessarily reproduce the exact graphical configuration of every published figure.
+As explained in the thesis, **the visualizations included in the dissertation were created from data produced by the operations documented in this repository, also using external visualization tools**, including **Datawrapper** and **Flourish**. The repository documents the calculations and generation of intermediate data, but does not necessarily reproduce the exact graphical configuration of every published figure. The final section of the notebook, *Figure della tesi (capitolo 5)*, redraws the Chapter 5 figures in a common style directly from the CSV files produced by the previous cells; steps added only for presentation (smoothed curves, a shared scale across maps) are noted in the cells.
 
 ## 8. Research reference
 
