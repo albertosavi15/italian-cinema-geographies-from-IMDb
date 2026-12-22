@@ -59,10 +59,10 @@ La versione pubblicata comprende **le operazioni selezionate per la tesi e alcun
 **Coefficiente di mobilità regionale.** Per ogni film, il numero di regioni distinte (`Region_Variety`) viene normalizzato secondo la formula:
 
 ```text
-Mobility_Coefficient = (Region_Variety - 1) / (max_region_variety - 1)
+Mobility_Coefficient = (min(Region_Variety, 5) - 1) / 4
 ```
 
-Un film associato a una sola regione ottiene 0; il valore 1 corrisponde alla massima varietà osservata nel campione di riferimento. Lo script ricalcola il massimo in alcune analisi su sottoinsiemi: valori normalizzati ottenuti con massimi differenti non sono direttamente confrontabili senza considerare tale differenza.
+Un film associato a una sola regione ottiene 0; il valore 1 corrisponde a cinque o più regioni. Il massimo è fissato a cinque per tutte le analisi (corpus completo, 2000–2025, esclusione del Lazio), così che i valori siano confrontabili tra loro. Nella media per regione ogni film conta una sola volta per ciascuna regione in cui compare, indipendentemente dal numero delle sue location in quella regione.
 
 **Indice di autonomia regionale.** È il rapporto tra il numero di film associati esclusivamente a una regione e il numero complessivo di film associati a quella regione, anche in compresenza con altre regioni. L'indice misura l'esclusività dell'associazione territoriale **all'interno dei dati disponibili**; non esprime indipendenza economica o produttiva.
 
@@ -173,10 +173,10 @@ The published version contains **the operations selected for the thesis as well 
 **Regional mobility coefficient.** For each film, the number of distinct regions (`Region_Variety`) is normalized using:
 
 ```text
-Mobility_Coefficient = (Region_Variety - 1) / (max_region_variety - 1)
+Mobility_Coefficient = (min(Region_Variety, 5) - 1) / 4
 ```
 
-A film associated with a single region receives 0; a value of 1 corresponds to the maximum regional variety observed in the reference sample. The script recalculates this maximum for certain subsets; normalized values obtained using different maxima are not directly comparable without accounting for this difference.
+A film associated with a single region receives 0; a value of 1 corresponds to five or more regions. The maximum is fixed at five in every analysis (full dataset, 2000–2025, Lazio excluded), so that values are comparable. In the regional averages each film counts once for each region it appears in, regardless of how many of its locations fall in that region.
 
 **Regional autonomy index.** This is the ratio between films associated exclusively with a given region and all films associated with that region, including those also associated with other regions. It measures the exclusivity of territorial associations **within the available data**; it does not measure economic or production independence.
 
