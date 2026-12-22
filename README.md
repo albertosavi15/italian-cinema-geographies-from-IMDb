@@ -32,7 +32,7 @@ Il repository pubblico contiene il codice delle analisi e la relativa documentaz
 
 Il primo CSV contiene **11.418 righe**; il secondo **20.850 righe**, riferite agli stessi **11.418 identificativi IMDb**. La differenza deriva dalla struttura uno-a-molti delle associazioni film–location e dalla presenza di film senza informazioni geografiche utilizzabili. Il dataset geografico è la versione integrata di dicembre 2026: alle 18.495 righe della raccolta originale (`fonte_location = scraping_originale`) si aggiungono 2.355 righe di location recuperate in una verifica successiva (`fonte_location = integrazione_dic2026`); la colonna `corretta_dic2026` segnala le 173 righe originali corrette nella stessa verifica.
 
-**Richiesta dei dati.** Chi desidera accedere ai dataset per finalità di studio, verifica o riproducibilità della ricerca può scrivere ad **Alberto Savi**: [albertosavi95@gmail.com](mailto:albertosavi95@gmail.com). La condivisione avverrà nel rispetto delle condizioni applicabili alle fonti originali.
+**Richiesta dei dati.** I dataset completi non sono pubblicati nel repository per scrupolo nei confronti delle condizioni d'uso di IMDb, che non consentono di ripubblicarne i dati. Sono però disponibili su richiesta: chi desidera accedervi per finalità di studio, verifica o riproducibilità della ricerca può scrivere ad **Alberto Savi**, [alberto.savi@unimi.it](mailto:alberto.savi@unimi.it) oppure [albertosavi95@gmail.com](mailto:albertosavi95@gmail.com). La condivisione avverrà nel rispetto delle condizioni applicabili alle fonti originali.
 
 Lo script produce tabelle CSV derivate, grafici e `film_locations_map.html`, una mappa interattiva delle location dotate di coordinate. Gli output vengono generati durante l'esecuzione e non sono necessari come input.
 
@@ -42,7 +42,7 @@ Lo script produce tabelle CSV derivate, grafici e `film_locations_map.html`, una
 
 Il codice comprende le seguenti operazioni:
 
-1. **Mappatura delle location:** visualizzazione interattiva con Folium, marcatori raggruppati e collegamenti alle schede IMDb.
+1. **Mappatura delle location:** visualizzazione interattiva con Folium, marcatori raggruppati e collegamenti alle schede IMDb; i titoli italiani mancanti e, dove presenti, le immagini dei film (Wikimedia Commons) sono recuperati da Wikidata tramite l'identificativo IMDb.
 2. **Distribuzione geografica:** conteggi per continente, paese e regione italiana, anche su base quinquennale.
 3. **Incidenza regionale e variazione temporale:** frequenze relative regionali e coefficienti di variazione, con aggregazioni annuali e quinquennali.
 4. **Mobilità regionale:** numero di regioni associate a ciascun film, coefficiente di mobilità, distribuzione per classi e andamento temporale; sono comprese elaborazioni che escludono il Lazio o i film associati esclusivamente al Lazio.
@@ -148,7 +148,7 @@ The public repository contains the analysis code and its documentation. The scri
 
 The first CSV contains **11,418 rows**; the second contains **20,850 rows** relating to the same **11,418 IMDb identifiers**. This difference reflects the one-to-many structure of film–location associations and the inclusion of films without usable geographical information. The geographical dataset is the integrated version of December 2026: the 18,495 rows of the original collection (`fonte_location = scraping_originale`) are complemented by 2,355 location rows recovered in a later check (`fonte_location = integrazione_dic2026`); the `corretta_dic2026` column flags the 173 original rows corrected during the same check.
 
-**Requesting the data.** Researchers wishing to access the datasets for study, verification, or reproducibility purposes may contact **Alberto Savi** at [albertosavi95@gmail.com](mailto:albertosavi95@gmail.com). Data sharing is subject to the applicable terms of the original sources.
+**Requesting the data.** The full datasets are not published in this repository out of caution regarding IMDb's conditions of use, which do not allow its data to be republished. They are, however, available on request: researchers wishing to access them for study, verification, or reproducibility purposes may contact **Alberto Savi** at [alberto.savi@unimi.it](mailto:alberto.savi@unimi.it) or [albertosavi95@gmail.com](mailto:albertosavi95@gmail.com). Data sharing is subject to the applicable terms of the original sources.
 
 The script generates derived CSV tables, charts, and `film_locations_map.html`, an interactive map of locations with available coordinates. These outputs are created during execution and are not required as inputs.
 
@@ -158,7 +158,7 @@ The script generates derived CSV tables, charts, and `film_locations_map.html`, 
 
 The code includes the following operations:
 
-1. **Location mapping:** interactive Folium map with clustered markers and links to IMDb film pages.
+1. **Location mapping:** interactive Folium map with clustered markers and links to IMDb film pages; missing Italian titles and, where available, film images (Wikimedia Commons) are retrieved from Wikidata via the IMDb identifier.
 2. **Geographical distribution:** counts by continent, country, and Italian region, including five-year aggregations.
 3. **Regional incidence and temporal variation:** regional relative frequencies and coefficients of variation, aggregated annually and over five-year periods.
 4. **Regional mobility:** number of regions associated with each film, mobility coefficient, class distributions, and temporal trends; additional analyses exclude Lazio or films associated exclusively with Lazio.
